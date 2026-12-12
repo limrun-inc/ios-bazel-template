@@ -77,3 +77,8 @@ lim ios create --attach
 Every successful `--config=limrun` build then auto-reinstalls and relaunches the
 app on the simulator. No local Xcode, no codesigning, the same build runs from
 Linux or macOS.
+
+## Docs
+
+See [Build an iOS app with Bazel from Claude Code on the web](https://docs.limrun.com/guides/ios-bazel-claude-code-web)
+for a walkthrough that starts from this template.
